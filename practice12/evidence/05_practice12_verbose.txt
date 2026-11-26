@@ -1,0 +1,17 @@
+
+ RUN  v2.1.9 /Users/darn/Documents/repos/smart-campus-final
+
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T1 valid free interval -> Available
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T2 overlap with an existing booking -> Unavailable
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T3 blocked room -> Unavailable
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T4 duration = 0 -> validation error
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T5 duration = 121 minutes -> validation error
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T6 past start time -> validation error
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T7 adjacent non-overlapping interval -> Available
+ ✓ src/practice12.test.ts > Practice #12 shared test cases > T8 booking data unchanged after checks
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  14:17:32
+   Duration  170ms (transform 17ms, setup 0ms, collect 16ms, tests 1ms, environment 0ms, prepare 21ms)
+
