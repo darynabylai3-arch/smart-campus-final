@@ -5,7 +5,7 @@
 **Class time:** Thursday 14:00–17:00
 **GitHub repository:** https://github.com/darynabylai3-arch/smart-campus-final
 **Shared requirements sheet:** `practice12/REQUIREMENTS.md` (also in the repository)
-**Live demo:** not published (publishing is a separate step; add the link here if published)
+**Live demo (code-based):** https://claude.ai/artifact/GcEzokzA2im8rMsJojKijc (the link is private until shared from the page's Share menu)
 
 ---
 
