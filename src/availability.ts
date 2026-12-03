@@ -33,7 +33,11 @@ export function checkAvailability(
 
   // AC2: max 120 minutes
   if (end - start > MAX_BOOKING_MINUTES) {
-    return { status: "unavailable", reason: "Bookings cannot exceed 120 minutes.", code: "TOO_LONG" };
+    return {
+      status: "unavailable",
+      reason: `Requested duration is ${end - start} minutes, but bookings can be at most ${MAX_BOOKING_MINUTES} minutes. Move the end time earlier.`,
+      code: "TOO_LONG",
+    };
   }
 
   // AC3: blocked room
